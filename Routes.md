@@ -1,115 +1,156 @@
-# Routes
-
+# Web Routes
+Here are all the user accessible routes for the project.
 
 ## Home
-* TYPE       URL                   METHOD   VIEW
-* ---------- --------------------- -------- -------------
 ```
-* GET	      /                         index
-* GET	      /home                     index
-* GET	      /about	                about
-* GET	      /help	                help
+TYPE         URL                        METHOD                  VIEW
+----------   -------------------------- ----------------------  -------------
+GET	      /                          index                   home.index
+GET	      /home                      index                   home.index
+GET	      /about	                 about                   home.about
+GET	      /help	                 help                    home.help
 ```
 
 ## Authentication
 ```
-* GET	      /login                    showLoginForm
-* POST	      /login	                login
-* GET	      /logout	                logout
-* GET	      /register                 showRegistrationForm
-* POST	      /register                 register
-* GET         /password/reset/{token}   showResetForm
-* POST        /password/reset           reset
-* POST        /password/email           sendResetLinkEmail
+TYPE         URL                        METHOD                  VIEW
+----------   -------------------------- ----------------------  -------------
+GET	      /login                     showLoginForm           auth.login
+POST	      /login	                 login
+GET	      /logout	                 logout
+GET	      /register                  showRegistrationForm    auth.register
+POST	      /register                  register
+GET           /password/reset/{token}    showResetForm           auth.passwords.reset
+POST          /password/reset            reset
+POST          /password/email            sendResetLinkEmail      auth.passwords.email
 ```
 
 ## User
 ```
-* GET	      /user                     index    users.index
-* GET	      /user/create	        create   users.create
-* POST	      /user	                store    users.store
-* GET	      /user/{id}                show     users.show
-* GET	      /user/{id}/edit           edit     users.edit
-* PUT/PATCH   /user/{id}                update   users.update
-* DELETE      /user/{id}                destroy  users.destroy
-* PUT	      /user/{id}/restore        restore  users.restore
+TYPE         URL                        METHOD                  VIEW
+----------   -------------------------- ----------------------  -------------
+GET	      /user                      index                   users.index
+GET	      /user/create	         create                  users.create
+POST	      /user	                 store                   
+GET	      /user/{id}                 show                    users.show
+GET	      /user/{id}/edit            edit                    users.edit
+PUT/PATCH     /user/{id}                 update                  
+DELETE        /user/{id}                 destroy                 
+PUT	      /user/{id}/restore         restore                 
 ```
 
 ## Device
 ```
-* GET	      /device                   index    device.index
-* GET	      /device/create	        create   device.create
-* POST	      /device	                store    device.store
-* GET	      /device/{id}              show     device.show
-* GET	      /device/{id}/edit         edit     device.edit
-* PUT/PATCH   /device/{id}              update   device.update
-* DELETE      /device/{id}              destroy  device.destroy
-* PUT	      /device/{id}/restore      restore  device.restore
+TYPE         URL                        METHOD                  VIEW
+----------   -------------------------- ----------------------  -------------
+GET	      /device                    index                   device.index
+GET	      /device/create	         create                  device.create
+POST	      /device	                 store                   
+GET	      /device/{id}               show                    device.show
+GET	      /device/{id}/edit          edit                    device.edit
+PUT/PATCH     /device/{id}               update                  
+DELETE        /device/{id}               destroy                 
+PUT	      /device/{id}/restore       restore                 
 ```
 
 ## Dashboard
 ```
-* GET	      /dashboard                index        dashboard.index
-* GET	      /dev_layout	        dev_layout   dashboard.create
+TYPE         URL                        METHOD                  VIEW
+----------   -------------------------- ----------------------  -------------
+GET	      /dashboard                 index                   dashboard.index
+GET	      /dev_layout	         dev_layout              dashboard.dev_layout
 ```
 
 ## Activity Log
 ```
-* GET	      /logs                     index    activity.index
+TYPE         URL                        METHOD                  VIEW
+----------   -------------------------- ----------------------  -------------
+GET	      /logs                      index                   activitylog.index
 ```
 
 ## Sensor
 ```
-* GET	      /sensor                   index    sensor.index
-* GET	      /sensor/create	        create   sensor.create
-* POST	      /sensor	                store    sensor.store
-* GET	      /sensor/{id}              show     sensor.show
-* GET	      /sensor/{id}/edit         edit     sensor.edit
-* PUT/PATCH   /sensor/{id}              update   sensor.update
-* DELETE      /sensor/{id}              destroy  sensor.destroy
+TYPE         URL                        METHOD                  VIEW
+----------   -------------------------- ----------------------  -------------
+GET	      /sensor                    index                   sensor.index
+GET	      /sensor/create	         create                  sensor.create
+POST	      /sensor	                 store                   
+GET	      /sensor/{id}               show                    sensor.show
+GET	      /sensor/{id}/edit          edit                    sensor.edit
+PUT/PATCH     /sensor/{id}               update                  
+DELETE        /sensor/{id}               destroy                 
 ```
 
 ## SensorData
 ```
-* GET	      /sensordata               index    sensordata.index
-* GET	      /sensordata/create        create   sensordata.create
-* POST	      /sensordata	        store    sensordata.store
-* GET	      /sensordata/{id}          show     sensordata.show
-* GET	      /sensordata/{id}/edit     edit     sensordata.edit
-* PUT/PATCH   /sensordata/{id}          update   sensordata.update
-* DELETE      /sensordata/{id}          destroy  sensordata.destroy
+TYPE         URL                        METHOD                  VIEW
+----------   -------------------------- ----------------------  -------------
+GET	      /sensordata                index                   sensordata.index
+GET	      /sensordata/create         create                  sensordata.create
+POST	      /sensordata	         store                   
+GET	      /sensordata/{id}           show                    sensordata.show
+GET	      /sensordata/{id}/edit      edit                    sensordata.edit
+PUT/PATCH     /sensordata/{id}           update                  
+DELETE        /sensordata/{id}           destroy                 
 ```
 
 ## Image
 ```
-* GET	      /image/device/{device_id} show    image.device
+TYPE         URL                        METHOD                  VIEW
+----------   -------------------------- ----------------------  -------------
+GET	      /image/device/{device_id}  show                    
 ```
 
 ## Location
 ```
-* GET	      /location                 index    location.index
-* GET	      /location/create	        create   location.create
-* POST	      /location	                store    location.store
-* GET	      /location/{id}            show     location.show
-* GET	      /location/{id}/edit       edit     location.edit
-* PUT/PATCH   /location/{id}            update   location.update
-* DELETE      /location/{id}            destroy  location.destroy
+TYPE         URL                        METHOD                  VIEW
+----------   -------------------------- ----------------------  -------------
+GET	      /location                  index                   location.index
+GET	      /location/create	         create                  location.create
+POST	      /location	                 store                   
+GET	      /location/{id}             show                    location.show
+GET	      /location/{id}/edit        edit                    location.edit
+PUT/PATCH     /location/{id}             update                  
+DELETE        /location/{id}             destroy                 
 ```
 
 ## Site
 ```
-* GET	      /site                     index    site.index
-* GET	      /site/create	        create   site.create
-* POST	      /site	                store    site.store
-* GET	      /site/{id}                show     site.show
-* GET	      /site/{id}/edit           edit     site.edit
-* PUT/PATCH   /site/{id}                update   site.update
-* DELETE      /site/{id}                destroy  site.destroy
+TYPE         URL                        METHOD                  VIEW
+----------   -------------------------- ----------------------  -------------
+GET	      /site                      index                   site.index
+GET	      /site/create	         create                  site.create
+POST	      /site	                 store                   
+GET	      /site/{id}                 show                    site.show
+GET	      /site/{id}/edit            edit                    site.edit
+PUT/PATCH     /site/{id}                 update                  
+DELETE        /site/{id}                 destroy                 
 ```
 
 ## Extras (WIP)
 ```
-* GET	      /unit                     index
-* GET	      /admin	                index
-* GET	      /user-notifications       index
+TYPE         URL                        METHOD                  VIEW
+----------   -------------------------- ----------------------  -------------
+GET	      /unit                      index
+GET	      /admin	                 index
+GET	      /user-notifications        index
+```
+
+# API Routes
+Here are all the device accessible routes for the project.
+
+## API
+```
+TYPE         URL                        METHOD                  VIEW
+----------   -------------------------- ----------------------  -------------
+GET	      /register                  index                   
+GET	      /update                    index                   
+GET	      /sensor                    index                   
+GET	      /show                      index                   
+GET	      /image                     index                   
+POST	      /register	                 register                
+POST	      /update	                 update                
+POST	      /sensor	                 sensor                
+POST	      /show/{device}	         show                
+POST	      /image	                 image                
 ```
