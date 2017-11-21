@@ -1,4 +1,4 @@
-##Creating an Account:  
+## Creating an Account:  
 To create a SmartSettia account:  
 1a) Go to [www.smartsettia.com/register](www.smartsettia.com/register)  
 Or  
