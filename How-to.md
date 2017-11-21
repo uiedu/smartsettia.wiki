@@ -1,5 +1,5 @@
 ## Creating an Account:  
-To create a SmartSettia account:  
+#### To create a SmartSettia account:  
 1a) Go to [www.smartsettia.com/register](www.smartsettia.com/register)  
 Or  
 1b) While on [www.smartsettia.com](www.smartsettia.com) click the Register button on the navigation bar located on the top right of your screen  
