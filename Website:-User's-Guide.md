@@ -33,7 +33,7 @@ Or
 
 ## Edit a Device Through Manage Devices:  
 ### To edit a specific device on the Manage Devices page:  
-1) Follow Go to Manage Devices  
+1) Follow [Go to Manage Devices](#go-to-manage-devices)  
 2) Click on the specific device’s name you want to edit  
 [[/images/manage/devices/manage_devices_name.jpg|Device edit button image]]  
 3) Scroll down beneath the detailed device info and click the orange edit device button  
