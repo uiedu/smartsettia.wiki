@@ -27,8 +27,8 @@ Or
 [[/images/dashboard/nav_bar_user_dashboard.jpg|Dahsboard button image]]  
 2) Click on the Edit button to the right of the specific device you want to edit   
 [[/images/dashboard/controls_edit.jpg|Dahsboard edit button image]]  
-3) Edit the fields you want changed
-4) Click the Save button
+3) Edit the fields you want changed  
+4) Click the Save button  
 [[/images/dashboard/edit_modal.jpg|Dahsboard edit image]]  
 
 ## Edit a Device Through Manage Devices:  
@@ -40,3 +40,14 @@ Or
 4) Edit the fields you want changed  
 5) Click the Save button  
 [[/images/manage/devices/edit_device.jpg|Device edit image]]  
+
+## Go to Manage Devices:  
+### To manage your connected devices:  
+1a) Go to www.smartsettia.com/device  
+Or  
+1b) While on www.smartsettia.com click the Manage dropdown button on the navigation bar located on the top right of your screen  
+[[/images/manage/nav_bar_user_manage.jpg|Manage button image]]  
+2) Click the Manage Devices button on the dropdown menu  
+[[/images/manage/manage_dropdown.JPG|Manage dropdown image]]  
+3) You will now be on the Manage Devices page  
+[[/images/manage/devices/manage_devices.jpg|Manage devices image]]  
