@@ -7,11 +7,11 @@
 [Edit a Device Through Manage Devices](#edit-a-device-through-manage-devices)  
 [Go to Manage Devices](#go-to-manage-devices)  
 
-# The Dashboard Page  
+## The Dashboard Page  
 The dashboard page will be the main page you will use to interact with your connected devices. The dashboard displays many pieces of import info including your currently selected site, selected location, selected device details, and device list. Your assigned role will dictate which actions you can see/perform on the dashboard (See role-based access control for more info).  
 [[/images/dashboard/dashboard.jpg]]  
  
-## The dashboard explained  
+### The dashboard explained  
 #### Site and Location:  
 Sites and the locations can be defined to represent different things. If multiple companies are using the same website then the site can be used to represent each company while the location can represent a physical location for that company. If one company is using the entire website then site and location may represent smaller entities. For example, site may be used to represent specific buildings on a company’s property while the locations could represent specific rooms or locations in the specified building.  
 
