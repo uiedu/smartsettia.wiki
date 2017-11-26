@@ -9,7 +9,7 @@
 
 ## The Dashboard Page  
 The dashboard page will be the main page you will use to interact with your connected devices. The dashboard displays many pieces of import info including your currently selected site, selected location, selected device details, and device list. Your assigned role will dictate which actions you can see/perform on the dashboard (See role-based access control for more info).  
-[[/images/dashboard/dashboard.jpg]]  
+[[/images/dashboard/overview.jpg]]  
  
 ### The Dashboard Explained  
 #### Site and Location:  
@@ -17,11 +17,11 @@ Sites and the locations can be defined to represent different things. If multipl
 
 #### Site:  
 Located at the top of the dashboard is the currently selected site. In the following image, the currently selected site is the `University of Idaho`. Located to the right of the site is a dropdown menu that allows you to switch between your created sites. If there are no other sites created then this dropdown menu will not be shown.  
-[[/images/dashboard/dashboard_site.jpg]]  
+[[/images/dashboard/site.jpg]]  
 
 #### Location:  
 Located beneath the site is the currently selected location. In the following image, the currently selected location is the `6th Street Greenhouse`. As can be seen there is no dropdown menu being shown next to the location. This is because the current site only contains the currently selected location. If there were more locations then the dropdown menu would be displayed to you.  
-[[/images/dashboard/dashboard_location.jpg]]  
+[[/images/dashboard/location.jpg]]  
  
 #### Device Details:  
 Underneath the location is the selected device details. Firstly, you will see the selected devices name like in the image below the selected device is `engr-smarsettia-2`. Beneath the device’s name is the currently selected open and close times for the covering system displayed in the user’s selected time zone. Next, we have the devices current image beneath the open and close time. This image will update based on the image rate setting on the edit device page. If the device stops updating its image then you will see an alert bar on the bottom of the image informing you the device image is stale. This will only be shown if the device misses three image updates based on the image rate and an added minute has passed. Located below the image is a button that will allow you to download the currently displayed image.  
