@@ -1,3 +1,12 @@
+## Overview:  
+[The Dashboard](#the-dashboard-page)  
+## How To:  
+[Creating an Account](#creating-an-account)  
+[Logging in](#logging-in)  
+[Edit a Device Through the Dashboard](#edit-a-device-through-the-dashboard)  
+[Edit a Device Through Manage Devices](#edit-a-device-through-manage-devices)  
+[Go to Manage Devices](#go-to-manage-devices)  
+
 # The Dashboard Page  
 The dashboard page will be the main page you will use to interact with your connected devices. The dashboard displays many pieces of import info including your currently selected site, selected location, selected device details, and device list. Your assigned role will dictate which actions you can see/perform on the dashboard (See role-based access control for more info).  
 [[/images/dashboard/dashboard.jpg]]  
