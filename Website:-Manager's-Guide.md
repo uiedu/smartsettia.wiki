@@ -1,6 +1,4 @@
 ## How To:  
-[Creating an Account](#creating-an-account)  
-[Logging in](#logging-in)  
 [Edit a Device Through the Dashboard](#edit-a-device-through-the-dashboard)  
 [Edit a Device Through Manage Devices](#edit-a-device-through-manage-devices)  
 [Go to Manage Devices](#go-to-manage-devices)  
