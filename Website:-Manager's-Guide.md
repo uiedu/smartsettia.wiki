@@ -1,8 +1,9 @@
 ## Overview:  
 
 ## How To:  
-[Edit a Device using the Dashboard](#edit-a-device-using-the-dashboard)  
-[Edit a Device using the Manage Menu](#edit-a-device-using-the-manage-menu)  
+[Edit a Device's Schedule](#edit-a-devices-schedule)    
+[Go to Edit Device using the Dashboard](#edit-to-edit-device-using-the-dashboard)  
+[Go to Edit Device using the Manage Menu](#go-to-edit-device-using-the-manage-menu)  
 [View the Activity Logs](#view-the-activity-logs)  
 [Go to Manage Devices](#go-to-manage-devices)  
 [Go to Manage Locations](#go-to-manage-locations)  
@@ -10,7 +11,19 @@
 [Go to Manage Users](#go-to-manage-users)  
 
 # How To:  
-## Edit a Device using the Dashboard:  
+## Edit a Device's Schedule:  
+### To edit a specific device's schedule:  
+1a) Follow the [Edit a Device using the Dashboard](#edit-a-device-using-the-dashboard) guide  
+Or  
+1b) Follow the [Edit a Device using the Manage Menu](#edit-a-device-using-the-manage-menu) guide  
+2) Edit the `Open Time` input field with the time you want the device to open at  
+[[/images/manage/devices/open_time.jpg]]  
+3) Edit the `Close Time` input field with the time you want the device to close at  
+[[/images/manage/devices/close_time.jpg]]  
+4) Click the `Save` button  
+[[/images/manage/devices/save.jpg|Device edit image]]  
+
+## Go to Edit Device using the Dashboard:  
 ### To edit a specific device on the Dashboard page:  
 1a) Go to www.smartsettia.com/dashboard  
 Or  
@@ -18,19 +31,17 @@ Or
 [[/images/dashboard/nav_bar.jpg|Dahsboard button image]]  
 2) Click on the `Edit` button to the right of the specific device you want to edit   
 [[/images/dashboard/controls_edit.jpg|Dahsboard edit button image]]  
-3) Edit the fields you want changed  
-4) Click the `Save` button  
-[[/images/dashboard/edit_modal.jpg|Dahsboard edit image]]  
+3) You are now on the edit device modal
+[[/images/manage/dashboard/edit_modal.jpg|Device edit image]]  
 
-## Edit a Device using the Manage Menu:  
+## Go to Edit Device using the Manage Menu:  
 ### To edit a specific device on the Manage Devices page:  
 1) Follow [Go to Manage Devices](#go-to-manage-devices)  
 2) Click on the specific device’s name you want to edit  
 [[/images/manage/devices/select_name.jpg|Device edit button image]]  
 3) Scroll down beneath the detailed device info and click the orange edit device button  
 [[/images/manage/devices/panel_edit.jpg]]  
-4) Edit the fields you want changed  
-5) Click the `Save` button  
+4) You are now on the edit device page
 [[/images/manage/devices/edit.jpg|Device edit image]]  
 
 ## View the Activity Logs:  
