@@ -31,7 +31,7 @@ Or
 Or  
 1b) While on www.smartsettia.com click the Manage dropdown button on the navigation bar located on the top right of your screen  
 [[/images/manage/nav_bar.jpg|Manage button image]]  
-2) Click the Manage Devices button on the dropdown menu  
-[[/images/manage/dropdown.jpg|Manage dropdown image]]  
+2) Click the `Devices` button on the dropdown menu  
+[[/images/manage/dropdown_devices.jpg|Manage dropdown image]]  
 3) You will now be on the Manage Devices page  
 [[/images/manage/devices/overview.jpg|Manage devices image]]  
