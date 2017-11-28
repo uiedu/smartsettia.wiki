@@ -1,5 +1,6 @@
 ## Overview:  
 [The Dashboard](#the-dashboard-page)  
+[The Device Information Page](#the-device-information-page)
 ## How To:  
 [Creating an Account](#creating-an-account)  
 [Logging in](#logging-in)  
@@ -27,6 +28,26 @@ Underneath the location is the selected device details. Firstly, you will see th
 #### Device Table:  
 Lastly to the right or beneath the device details (depending if you are on a computer or smartphone) you will see the device table. The device table will list all devices belonging to the selected location. In the image below the selected location only contains one device. The first column of the device table displays the device’s name followed by the device’s status. The device’s status will display the text `Online` if the device is still communicating with the server or `Last seen` followed by the time the device last communicated with the server. The `Last seen` text will be shown if the device misses three updates based on its update rate and an added minute. The second column displays the device’s controls. From right to left we have the `View` button that allows you to select a device that will display the device’s details on the dashboard as explained in the Device Details section. Next is the device’s `Open/Close` button. This button allows you to open or close the devices cover. The following button is `Graphs` which will display the devices sensor graphs. Next is the `Lock/Unlock` button that allows you to lock the device which will prevent the device from opening or closing. Use this button when maintenance is taking place or someone is working locally on the device. Lastly you have the `Edit` button that allows you to edit the devices settings/details.  
 [[/images/dashboard/controls.jpg]]  
+
+## The Device Information Page
+The device information page gives you a detailed look at the selected device’s settings, values, sensor data, and sensor graphs. This page is made up of the three panels containing all of this information and they are the device details panel, sensors panel, and graphs panel. Your assigned role will dictate which actions you can see/perform on the device information page (See role-based access control for more info).  
+
+### The Device Information Page Explained  
+#### Device Details Panel:  
+This panel contains all the detailed information about the selected device. This ranges from the device’s current picture to the device’s configured open and close times.  
+[[/images/device_information_page/details.jpg]]  
+
+#### Device Details Panel Footer:  
+Located at the bottom of the device details panel is a footer that contains three buttons. From left to right you have the Return button that will bring you to the Manage Device Page. Next you have the Edit button that will allow you to edit the device. Lastly you have the Delete button that will allow you to move the device to the trash.  
+[[/images/manage/devices/panel_buttons.jpg]]  
+
+#### Sensors Panel:  
+The sensors panel lists all of the sensors that are connected to the selected device. This list contains four columns of details about each connected sensor. From left to right you have the sensors name, the type of sensor, the last value recorded from the sensor, and lastly when the sensor set its last value.  
+[[/images/device_information_page/sensors.jpg]]  
+
+#### Sensor Graph Panel:  
+Located beneath the sensors panel is the last panel on the device information page. This panel contains a graph for each sensor connected to the device. The graphs display the average value for each day for the last thirty days.  
+[[/images/device_information_page/graphs.jpg]]  
 
 ## Creating an Account:  
 #### To create a SmartSettia account:  
