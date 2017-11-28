@@ -4,6 +4,7 @@
 ## How To:  
 [Creating an Account](#creating-an-account)  
 [Logging in](#logging-in)  
+[View a Device's Details](#view-a-device's-details)  
 
 # Overview:  
 ## The Dashboard Page  
@@ -71,3 +72,13 @@ Or
 2) Enter your email address and your password   
 3) Click the `Login` button   
 [[/images/login.jpg|Login panel image]]  
+
+## View a Device's Details:  
+### To view a device's details:  
+1a) Go to www.smartsettia.com/dashboard  
+Or  
+1b) While on www.smartsettia.com click the `Dashboard` button on the navigation bar located on the top right of your screen  
+[[/images/dashboard/nav_bar.jpg|Dahsboard button image]]  
+2) Click on the specific device's name
+[[/images/dashboard/device_name.jpg]]  
+3) Scroll through all of the available device details on the [Device Information Page](#the-device-information-page)
