@@ -19,7 +19,7 @@ Or
 ### To edit a specific device on the Manage Devices page:  
 1) Follow [Go to Manage Devices](#go-to-manage-devices)  
 2) Click on the specific device’s name you want to edit  
-[[/images/manage/devices/overview_name.jpg|Device edit button image]]  
+[[/images/manage/devices/select_name.jpg|Device edit button image]]  
 3) Scroll down beneath the detailed device info and click the orange edit device button  
 4) Edit the fields you want changed  
 5) Click the Save button  
