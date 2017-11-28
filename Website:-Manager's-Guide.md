@@ -25,6 +25,7 @@ Or
 2) Click on the specific device’s name you want to edit  
 [[/images/manage/devices/select_name.jpg|Device edit button image]]  
 3) Scroll down beneath the detailed device info and click the orange edit device button  
+[[/images/manage/devices/panel_edit.jpg]]  
 4) Edit the fields you want changed  
 5) Click the `Save` button  
 [[/images/manage/devices/edit.jpg|Device edit image]]  
