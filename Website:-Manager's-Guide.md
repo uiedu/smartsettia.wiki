@@ -8,7 +8,7 @@
 1a) Go to www.smartsettia.com/dashboard  
 Or  
 1b) While on www.smartsettia.com click the Dashboard button on the navigation bar located on the top right of your screen  
-[[/images/dashboard/nav_bar_user_dashboard.jpg|Dahsboard button image]]  
+[[/images/dashboard/nav_bar.jpg|Dahsboard button image]]  
 2) Click on the Edit button to the right of the specific device you want to edit   
 [[/images/dashboard/controls_edit.jpg|Dahsboard edit button image]]  
 3) Edit the fields you want changed  
