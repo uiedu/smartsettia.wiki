@@ -1,6 +1,6 @@
 ## How To:  
 [Edit a Device Through the Dashboard](#edit-a-device-through-the-dashboard)  
-[Edit a Device Through Manage Devices](#edit-a-device-through-manage-devices)  
+[Edit a Device Through Manage Menu](#edit-a-device-through-manage-menu)  
 [Go to Manage Devices](#go-to-manage-devices)  
 [Go to Manage Locations](#go-to-manage-locations)  
 [Go to Activity Logs](#go-to-activity-logs)  
@@ -19,7 +19,7 @@ Or
 4) Click the `Save` button  
 [[/images/dashboard/edit_modal.jpg|Dahsboard edit image]]  
 
-## Edit a Device Through Manage Devices:  
+## Edit a Device Through Manage Menu:  
 ### To edit a specific device on the Manage Devices page:  
 1) Follow [Go to Manage Devices](#go-to-manage-devices)  
 2) Click on the specific device’s name you want to edit  
