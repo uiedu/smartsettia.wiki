@@ -1,15 +1,15 @@
 ## Overview:  
 
 ## How To:  
-[Edit a Device Through the Dashboard](#edit-a-device-through-the-dashboard)  
-[Edit a Device Through Manage Menu](#edit-a-device-through-manage-menu)  
+[Edit a Device using the Dashboard](#edit-a-device-using-the-dashboard)  
+[Edit a Device using the Manage Menu](#edit-a-device-using-the-manage-menu)  
+[View the Activity Logs](#view-the-activity-logs)  
 [Go to Manage Devices](#go-to-manage-devices)  
 [Go to Manage Locations](#go-to-manage-locations)  
-[View the Activity Logs](#view-the-activity-logs)  
 [Go to Manage Sites](#go-to-manage-sites)  
 [Go to Manage Users](#go-to-manage-users)  
 
-## Edit a Device Through the Dashboard:  
+## Edit a Device using the Dashboard:  
 ### To edit a specific device on the Dashboard page:  
 1a) Go to www.smartsettia.com/dashboard  
 Or  
@@ -21,7 +21,7 @@ Or
 4) Click the `Save` button  
 [[/images/dashboard/edit_modal.jpg|Dahsboard edit image]]  
 
-## Edit a Device Through Manage Menu:  
+## Edit a Device using the Manage Menu:  
 ### To edit a specific device on the Manage Devices page:  
 1) Follow [Go to Manage Devices](#go-to-manage-devices)  
 2) Click on the specific device’s name you want to edit  
@@ -31,6 +31,17 @@ Or
 4) Edit the fields you want changed  
 5) Click the `Save` button  
 [[/images/manage/devices/edit.jpg|Device edit image]]  
+
+## View the Activity Logs:  
+### To view the activity logs:  
+1a) Go to www.smartsettia.com/logs  
+Or  
+1b) While on www.smartsettia.com click the `Manage` dropdown button on the navigation bar located on the top right of your screen  
+[[/images/manage/nav_bar.jpg]]  
+2) Click the `Logs` button on the dropdown menu  
+[[/images/manage/logs/dropdown_logs.jpg]]  
+3) You will now be on the Activity Log page  
+[[/images/manage/logs/overview.jpg]]  
 
 ## Go to Manage Devices:  
 ### To manage your connected devices:  
@@ -53,17 +64,6 @@ Or
 [[/images/manage/locations/dropdown_locations.jpg]]  
 3) You will now be on the Manage Locations page  
 [[/images/manage/locations/overview.jpg]]  
-
-## View the Activity Logs:  
-### To view the activity logs:  
-1a) Go to www.smartsettia.com/logs  
-Or  
-1b) While on www.smartsettia.com click the `Manage` dropdown button on the navigation bar located on the top right of your screen  
-[[/images/manage/nav_bar.jpg]]  
-2) Click the `Logs` button on the dropdown menu  
-[[/images/manage/logs/dropdown_logs.jpg]]  
-3) You will now be on the Activity Log page  
-[[/images/manage/logs/overview.jpg]]  
 
 ## Go to Manage Sites:  
 ### To manage your sites:  
