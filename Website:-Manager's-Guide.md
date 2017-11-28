@@ -1,16 +1,22 @@
 ## Overview:  
 
 ## How To:  
+[Edit a Device's Schedule](#edit-a-device's-schedule)    
 [Edit a Device using the Dashboard](#edit-a-device-using-the-dashboard)  
 [Edit a Device using the Manage Menu](#edit-a-device-using-the-manage-menu)  
 [View the Activity Logs](#view-the-activity-logs)  
-[Edit a Device's Schedule](#edit-a-device's-schedule)    
 [Go to Manage Devices](#go-to-manage-devices)  
 [Go to Manage Locations](#go-to-manage-locations)  
 [Go to Manage Sites](#go-to-manage-sites)  
 [Go to Manage Users](#go-to-manage-users)  
 
 # How To:  
+## Edit a Device's Schedule:  
+### To edit a specific device's schedule:  
+1a) Follow the [Edit a Device using the Dashboard](#edit-a-device-using-the-dashboard) guide  
+Or  
+1b) Follow the [Edit a Device using the Manage Menu](#edit-a-device-using-the-manage-menu) guide  
+
 ## Edit a Device using the Dashboard:  
 ### To edit a specific device on the Dashboard page:  
 1a) Go to www.smartsettia.com/dashboard  
@@ -44,12 +50,6 @@ Or
 [[/images/manage/logs/dropdown_logs.jpg]]  
 3) You will now be on the Activity Log page  
 [[/images/manage/logs/overview.jpg]]  
-
-## Edit a Device's Schedule:  
-### To edit a specific device's schedule:  
-1a) Follow the [Edit a Device using the Dashboard](#edit-a-device-using-the-dashboard) guide  
-Or  
-1b) Follow the [Edit a Device using the Manage Menu](#edit-a-device-using-the-manage-menu) guide  
 
 ## Go to Manage Devices:  
 ### To manage your connected devices:  
