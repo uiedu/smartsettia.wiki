@@ -5,6 +5,7 @@
 [Creating an Account](#creating-an-account)  
 [Logging in](#logging-in)  
 
+# Overview:  
 ## The Dashboard Page  
 The dashboard page will be the main page you will use to interact with your connected devices. The dashboard displays many pieces of import info including your currently selected site, selected location, selected device details, and device list. Your assigned role will dictate which actions you can see/perform on the dashboard (See role-based access control for more info).  
 [[/images/dashboard/overview.jpg]]  
@@ -49,6 +50,7 @@ The sensors panel lists all of the sensors that are connected to the selected de
 Located beneath the sensors panel is the last panel on the device information page. This panel contains a graph for each sensor connected to the device. The graphs display the average value for each day for the last thirty days.  
 [[/images/device_information_page/graphs.jpg]]  
 
+# How To:  
 ## Creating an Account:  
 #### To create a SmartSettia account:  
 1a) Go to [www.smartsettia.com/register](www.smartsettia.com/register)  
