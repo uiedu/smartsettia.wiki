@@ -86,8 +86,8 @@ Or
 [[/images/dashboard/nav_bar.jpg|Dahsboard button image]]  
 2) Click on the `Edit` button to the right of the specific device you want to edit   
 [[/images/dashboard/controls_edit.jpg|Dahsboard edit button image]]  
-3) You are now on the edit device modal
-[[/images/manage/dashboard/edit.jpg|Device edit image]]  
+3) You are now on the edit device modal  
+[[/images/dashboard/edit_modal.jpg|Device edit image]]  
 
 ## Go to Edit Device using the Manage Menu:  
 ### To edit a specific device on the Manage Devices page:  
