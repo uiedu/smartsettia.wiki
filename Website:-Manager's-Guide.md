@@ -9,6 +9,7 @@
 [Go to Manage Sites](#go-to-manage-sites)  
 [Go to Manage Users](#go-to-manage-users)  
 
+# How To:  
 ## Edit a Device using the Dashboard:  
 ### To edit a specific device on the Dashboard page:  
 1a) Go to www.smartsettia.com/dashboard  
