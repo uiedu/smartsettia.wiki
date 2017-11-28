@@ -35,3 +35,47 @@ Or
 [[/images/manage/devices/dropdown_devices.jpg|Manage dropdown image]]  
 3) You will now be on the Manage Devices page  
 [[/images/manage/devices/overview.jpg|Manage devices image]]  
+
+## Go to Manage Locations:  
+### To manage your locations:  
+1a) Go to www.smartsettia.com/location  
+Or  
+1b) While on www.smartsettia.com click the `Manage` dropdown button on the navigation bar located on the top right of your screen  
+[[/images/manage/nav_bar.jpg]]  
+2) Click the `Locations` button on the dropdown menu  
+[[/images/manage/locations/dropdown_locations.jpg]]  
+3) You will now be on the Manage Locations page  
+[[/images/manage/locations/overview.jpg]]  
+
+## Go to Activity Logs:  
+### To view the activity logs:  
+1a) Go to www.smartsettia.com/logs  
+Or  
+1b) While on www.smartsettia.com click the `Manage` dropdown button on the navigation bar located on the top right of your screen  
+[[/images/manage/nav_bar.jpg]]  
+2) Click the `Logs` button on the dropdown menu  
+[[/images/manage/logs/dropdown_logs.jpg]]  
+3) You will now be on the Activity Log page  
+[[/images/manage/logs/overview.jpg]]  
+
+## Go to Manage Sites:  
+### To manage your sites:  
+1a) Go to www.smartsettia.com/site  
+Or  
+1b) While on www.smartsettia.com click the `Manage` dropdown button on the navigation bar located on the top right of your screen  
+[[/images/manage/nav_bar.jpg]]  
+2) Click the `Sites` button on the dropdown menu  
+[[/images/manage/sites/dropdown_sites.jpg]]  
+3) You will now be on the Manage Sites page  
+[[/images/manage/sites/overview.jpg]]  
+
+## Go to Manage Users:  
+### To manage your users:  
+1a) Go to www.smartsettia.com/user  
+Or  
+1b) While on www.smartsettia.com click the `Manage` dropdown button on the navigation bar located on the top right of your screen  
+[[/images/manage/nav_bar.jpg]]  
+2) Click the `Users` button on the dropdown menu  
+[[/images/manage/users/dropdown_users.jpg]]  
+3) You will now be on the Manage Users page  
+[[/images/manage/users/overview.jpg]]  
