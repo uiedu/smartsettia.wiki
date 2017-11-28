@@ -2,6 +2,10 @@
 [Edit a Device Through the Dashboard](#edit-a-device-through-the-dashboard)  
 [Edit a Device Through Manage Devices](#edit-a-device-through-manage-devices)  
 [Go to Manage Devices](#go-to-manage-devices)  
+[Go to Manage Locations](#go-to-manage-locations)  
+[Go to Activity Logs](#go-to-activity-logs)  
+[Go to Manage Sites](#go-to-manage-sites)  
+[Go to Manage Users](#go-to-manage-users)  
 
 ## Edit a Device Through the Dashboard:  
 ### To edit a specific device on the Dashboard page:  
