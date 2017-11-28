@@ -7,8 +7,6 @@
 [Go to Manage Locations](#go-to-manage-locations)  
 [Go to Manage Sites](#go-to-manage-sites)  
 [Go to Manage Users](#go-to-manage-users)  
-[Go to Edit Device using the Dashboard](#go-to-edit-device-using-the-dashboard)  
-[Go to Edit Device using the Manage Menu](#go-to-edit-device-using-the-manage-menu)  
 
 # How To:  
 ## Edit a Device's Schedule:  
