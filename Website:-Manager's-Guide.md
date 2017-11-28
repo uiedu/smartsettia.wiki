@@ -5,7 +5,7 @@
 [Edit a Device Through Manage Menu](#edit-a-device-through-manage-menu)  
 [Go to Manage Devices](#go-to-manage-devices)  
 [Go to Manage Locations](#go-to-manage-locations)  
-[Go to Activity Logs](#go-to-activity-logs)  
+[View the Activity Logs](#view-the-activity-logs)  
 [Go to Manage Sites](#go-to-manage-sites)  
 [Go to Manage Users](#go-to-manage-users)  
 
@@ -54,7 +54,7 @@ Or
 3) You will now be on the Manage Locations page  
 [[/images/manage/locations/overview.jpg]]  
 
-## Go to Activity Logs:  
+## View the Activity Logs:  
 ### To view the activity logs:  
 1a) Go to www.smartsettia.com/logs  
 Or  
