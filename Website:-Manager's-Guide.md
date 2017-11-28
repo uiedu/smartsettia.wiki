@@ -7,15 +7,15 @@
 [Go to Manage Locations](#go-to-manage-locations)  
 [Go to Manage Sites](#go-to-manage-sites)  
 [Go to Manage Users](#go-to-manage-users)  
-[Go to Edit Device using the Dashboard](#edit-to-edit-device-using-the-dashboard)  
+[Go to Edit Device using the Dashboard](#go-to-edit-device-using-the-dashboard)  
 [Go to Edit Device using the Manage Menu](#go-to-edit-device-using-the-manage-menu)  
 
 # How To:  
 ## Edit a Device's Schedule:  
 ### To edit a specific device's schedule:  
-1a) Follow the [Edit a Device using the Dashboard](#edit-a-device-using-the-dashboard) guide  
+1a) [Go to Edit Device using the Dashboard](#go-a-device-using-the-dashboard)  
 Or  
-1b) Follow the [Edit a Device using the Manage Menu](#edit-a-device-using-the-manage-menu) guide  
+1b) [Go to Edit Device using the Manage Menu](#edit-a-device-using-the-manage-menu)  
 2) Edit the `Open Time` input field with the time you want the device to open at  
 [[/images/manage/devices/open_time.jpg]]  
 3) Edit the `Close Time` input field with the time you want the device to close at  
