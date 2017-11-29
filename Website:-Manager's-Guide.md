@@ -1,5 +1,3 @@
-## Overview:  
-
 ## How To:  
 [Edit a Device's Schedule](#edit-a-devices-schedule)    
 [View the Activity Logs](#view-the-activity-logs)  
