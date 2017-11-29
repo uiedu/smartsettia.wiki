@@ -7,6 +7,7 @@
 [View a Device's Details](#view-a-device's-details)  
 [Open/Close a Device](#openclose-a-device)  
 [Lock/Unlock a Device](#lockunlock-a-device)  
+[Download a Device's Image](#download-a-devices-image)  
 
 # Overview:  
 ## The Dashboard Page  
@@ -81,9 +82,9 @@ Or
 Or  
 1b) While on www.smartsettia.com click the `Dashboard` button on the navigation bar located on the top right of your screen  
 [[/images/dashboard/nav_bar.jpg|Dahsboard button image]]  
-2) Click on the specific device's name
+2) Click on the specific device's name  
 [[/images/dashboard/device_name.jpg]]  
-3) Scroll through all of the available device details on the [Device Information Page](#the-device-information-page)
+3) Scroll through all of the available device details on the [Device Information Page](#the-device-information-page)  
 
 ## Open/Close a Device
 ### To open or close a device:  
@@ -91,7 +92,7 @@ Or
 Or  
 1b) While on www.smartsettia.com click the `Dashboard` button on the navigation bar located on the top right of your screen  
 [[/images/dashboard/nav_bar.jpg|Dahsboard button image]]  
-2) Click on the `Open`(or `Close`) button to the right of the specific device you want the action to place on  
+2) Click the `Open`(or `Close`) button to the right of the specific device you want the action to place on  
 Note: There is only one button for opening and closing a device. This button will only give you the available option that can be performed.  
 [[/images/dashboard/controls_close.jpg]]  
 
@@ -101,6 +102,17 @@ Note: There is only one button for opening and closing a device. This button wil
 Or  
 1b) While on www.smartsettia.com click the `Dashboard` button on the navigation bar located on the top right of your screen  
 [[/images/dashboard/nav_bar.jpg|Dahsboard button image]]  
-2) Click on the `Lock`(or `Unlock`) button to the right of the specific device you want the action to place on  
+2) Click the `Lock`(or `Unlock`) button to the right of the specific device you want the action to place on  
 Note: There is only one button for locking and unlocking a device. This button will only give you the available option that can be performed.  
 [[/images/dashboard/controls_lock.jpg]]  
+
+## Download a Device's Image
+### To download a device's image:  
+1a) Go to www.smartsettia.com/dashboard  
+Or  
+1b) While on www.smartsettia.com click the `Dashboard` button on the navigation bar located on the top right of your screen  
+[[/images/dashboard/nav_bar.jpg|Dahsboard button image]]  
+2) Click the `View` button to the right of the specific device  
+[[/images/dashboard/controls_view.jpg]]  
+3) Click the `Download Image` button located beneath the device's image  
+[[/images/dashboard/download_image.jpg]]  
