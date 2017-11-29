@@ -41,7 +41,7 @@ Or
 3) You are now on the edit user page  
 [[/images/manage/users/edit.jpg]]  
 4) Edit the `User Role` dropdown field with the role you want the user to have  
-[[/images/manage/devices/role.jpg]]  
+[[/images/manage/users/role.jpg]]  
 5) Click the `Save` button  
 [[/images/manage/devices/save.jpg]]  
 
