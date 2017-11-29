@@ -3,6 +3,7 @@
 ## How To:  
 [Edit a Device's Schedule](#edit-a-devices-schedule)    
 [View the Activity Logs](#view-the-activity-logs)  
+[Edit a User's Role](#edit-a-users-role)    
 [Go to Manage Devices](#go-to-manage-devices)  
 [Go to Manage Locations](#go-to-manage-locations)  
 [Go to Manage Sites](#go-to-manage-sites)  
@@ -31,6 +32,18 @@ Or
 [[/images/manage/logs/dropdown_logs.jpg]]  
 3) You will now be on the Activity Log page  
 [[/images/manage/logs/overview.jpg]]  
+
+## Edit a User's Role:  
+### To edit a user's role:  
+1) [Go to Manage Users](#go-to-manage-users)  
+2) Click the `Edit` button located in the actions column  
+[[/images/manage/users/overview_edit.jpg]]  
+3) You are now on the edit user page  
+[[/images/manage/users/edit.jpg]]  
+4) Edit the `User Role` dropdown field with the role you want the user to have  
+[[/images/manage/devices/role.jpg]]  
+5) Click the `Save` button  
+[[/images/manage/devices/save.jpg]]  
 
 ## Go to Manage Devices:  
 ### To manage your connected devices:  
@@ -94,5 +107,5 @@ Or
 [[/images/manage/devices/select_name.jpg|Device edit button image]]  
 3) Scroll down beneath the detailed device info and click the orange edit device button  
 [[/images/manage/devices/panel_edit.jpg]]  
-4) You are now on the edit device page
+4) You are now on the edit device page  
 [[/images/manage/devices/edit.jpg|Device edit image]]  
