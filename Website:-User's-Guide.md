@@ -4,9 +4,10 @@
 ## How To:  
 [Creating an Account](#creating-an-account)  
 [Logging in](#logging-in)  
-[View a Device's Details](#view-a-device's-details)  
+[View a Device's Details](#view-a-devices-details)  
 [Open/Close a Device](#openclose-a-device)  
 [Lock/Unlock a Device](#lockunlock-a-device)  
+[View a Device's Sensor Graphs](#view-a-devices-sensor-graphs)  
 [Download a Device's Image](#download-a-devices-image)  
 
 # Overview:  
@@ -105,6 +106,17 @@ Or
 2) Click the `Lock`(or `Unlock`) button to the right of the specific device you want the action to place on  
 Note: There is only one button for locking and unlocking a device. This button will only give you the available option that can be performed.  
 [[/images/dashboard/controls_lock.jpg]]  
+
+## View a Device's Sensor Graphs:  
+### To view a device's sensor graphs:  
+1a) Go to www.smartsettia.com/dashboard  
+Or  
+1b) While on www.smartsettia.com click the `Dashboard` button on the navigation bar located on the top right of your screen  
+[[/images/dashboard/nav_bar.jpg|Dahsboard button image]]  
+2) Click the `Graphs` button to the right of the specific device  
+[[/images/dashboard/controls_graphs.jpg]]  
+3) Scroll down to the sensor graphs panel  
+[[/images/device_information_page/graphs.jpg]]  
 
 ## Download a Device's Image
 ### To download a device's image:  
