@@ -1,3 +1,5 @@
+## Overview:  
+[Edit Device Page](#edit-device-page)  
 ## How To:  
 [Edit a Device's Schedule](#edit-a-devices-schedule)    
 [View the Activity Logs](#view-the-activity-logs)  
@@ -6,6 +8,39 @@
 [Go to Manage Locations](#go-to-manage-locations)  
 [Go to Manage Sites](#go-to-manage-sites)  
 [Go to Manage Users](#go-to-manage-users)  
+
+# Overview:  
+## Edit Device Page  
+The edit device page gives you access to all the details pertaining to a specific device. You are able to edit parameters ranging from the devices name to its update rates.  
+[[/images/manage/devices/edit.jpg|Device edit image]]  
+ 
+### Edit Device Page Explained  
+#### Name:  
+The first parameter you can edit is the devices name. A device name can only contain letters, numbers, underscores, dashes, spaces, periods and it must start with a letter or number.  
+[[/images/manage/devices/edit_name.jpg]]  
+
+#### Site and Location:  
+The site and location are explained in the user's guide specifically in [the dashboard page overview](https://github.com/uidaho/smartsettia/wiki/Website:-User's-Guide#the-dashboard-page). Changing the site or location will move the device to be contained within the new selection.  
+[[/images/manage/devices/edit_site_location.jpg]]  
+
+#### Open Time and Close Time:  
+The open time is the time the device should open the covering system and the close time is the time the device should close the covering system.  
+[[/images/manage/devices/edit_times.jpg]]  
+
+#### Update Rate, Image Rate, and Sensor Rate:  
+The server only allows sixty communications/connections per minute per device to prevent denial of service (DOS) attacks. So the three communications types device update, image update, and sensor update must not pass sixty updates per minute.  
+
+#### Update Rate:  
+The update rate is the interval the device posts and gets configuration data in seconds. The data ranges from open and close times to current commands like open and close.  
+[[/images/manage/devices/edit_update.jpg]]  
+
+#### Image Rate:  
+The image rate is the interval in which the device sends images to the server in seconds.  
+[[/images/manage/devices/edit_image.jpg]]  
+
+#### Sensor Rate:  
+The sensor rate is the interval in which the device sends sensor data to the server in seconds.  
+[[/images/manage/devices/edit_sensor.jpg]]  
 
 # How To:  
 ## Edit a Device's Schedule:  
