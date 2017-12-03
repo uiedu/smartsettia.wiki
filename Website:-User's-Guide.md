@@ -12,7 +12,7 @@
 
 # Overview:  
 ## The Dashboard Page  
-The dashboard page will be the main page you will use to interact with your connected devices. The dashboard displays many pieces of import info including your currently selected site, selected location, selected device details, and device list. Your assigned role will dictate which actions you can see/perform on the dashboard (See role-based access control for more info).  
+The dashboard page will be the main page you will use to interact with your connected devices. The dashboard displays many pieces of import info including your currently selected site, selected location, selected device details, and device list. Your assigned role will dictate which actions you can see/perform on the dashboard.  
 [[/images/dashboard/overview.jpg]]  
  
 ### The Dashboard Explained  
